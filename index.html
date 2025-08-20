@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Personal portfolio of Joyal Jinesh — AI & Data Science student, projects, CV, education, skills, and contact."/>
+  <meta name="keywords" content="portfolio, AI, data science, web developer, html5, css3, projects"/>
+  <meta name="author" content="Joyal Jinesh"/>
+  <title>Home · JJ Portfolio</title>
+  <link rel="icon" href="images/profile.jpg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/profile.jpg" alt="Logo" width="28" height="28"/>
+        <span>Joyal Jinesh</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="cv.html">CV</a>
+        <a href="education.html">Education &amp; Expertise</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  
+  <main class="container">
+    <section class="hero" aria-label="Hero">
+      <div class="particles-container" id="particles-js"></div>
+      <div class="hero-grid">
+        <div class="hero-left">
+          <h1 class="neon-title"><span id="greeting">Hello</span>, I'm <em>Joyal Jinesh</em></h1>
+          <p class="role">AI & Data Science Student</p>
+          <p class="tagline">I learn fast and love to explore new technologies.</p>
+          <div class="cta-row">
+            <a href="projects.html" class="btn btn-primary">
+              <i class="fas fa-code"></i> View Projects
+            </a>
+            <a href="cv.html" class="btn btn-ghost">
+              <i class="fas fa-file-alt"></i> View CV
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/joyal-jinesh-/" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Joyal-Jinesh" target="_blank" rel="noopener">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="avatar-wrap glow">
+            <img src="images/profile.jpg" alt="Profile photo" class="avatar"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-showcase">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">R</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">jQuery</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-database"></i> Data & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">AutoCAD</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="articles" aria-label="Dev.to feed">
+      <h2 class="section-title">Latest Articles <i class="fab fa-dev"></i></h2>
+      <p class="section-subtitle">Sharing knowledge and insights from my learning journey</p>
+      <div id="articles-container" class="articles-grid">
+        <div class="skeleton-article">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-text"></div>
+          <div class="skeleton-text short"></div>
+        </div>
+        <div class="skeleton-article">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-text"></div>
+          <div class="skeleton-text short"></div>
+        </div>
+        <div class="skeleton-article">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-text"></div>
+          <div class="skeleton-text short"></div>
+        </div>
+      </div>
+      <div id="articles-error" class="error" hidden></div>
+      <div class="view-all-container">
+        <a href="https://dev.to/" target="_blank" rel="noopener" class="btn btn-ghost">
+          View All Articles <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="slideshow" aria-label="RSET activities slideshow">
+      <h2 class="section-title">Life @ RSET — Highlights</h2>
+      <div class="slideshow-container">
+        <div class="slideshow-frame glow">
+          <img id="slide-image" src="images/wikylynx.jpg" alt="Slideshow image"/>
+          <div class="slideshow-overlay">
+            <h3 id="slide-title">Campus Life</h3>
+            <p id="slide-desc">Memorable moments from my engineering journey</p>
+          </div>
+        </div>
+        <div class="slideshow-controls">
+          <button id="prev-slide" class="btn btn-ghost small" aria-label="Previous slide">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="slide-indicators" id="slide-indicators"></div>
+          <button id="next-slide" class="btn btn-ghost small" aria-label="Next slide">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Joyal Jinesh</h3>
+          <p>AI & Data Science Student passionate about technology and innovation.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/joyal-jinesh-/" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Joyal-Jinesh" target="_blank" rel="noopener">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://dev.to/joyaljinesh" target="_blank" rel="noopener">
+              <i class="fab fa-dev"></i>
+            </a>
+            <a href="mailto:joyaljinesh@gmail.com">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Joyal Jinesh • <a href="mailto:joyaljinesh@gmail.com">joyaljinesh@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
